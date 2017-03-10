@@ -1,6 +1,8 @@
 #What's this?
 Bugfixed version of rpg_svo. It runs ROS(kinect)/Ubuntu 16.4
 
+(Call for test!)
+
 #Install
 Please see here =>https://github.com/uzh-rpg/rpg_svo/wiki/Installation:-ROS
 
